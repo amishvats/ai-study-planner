@@ -1,0 +1,32 @@
+CS201 - DATA STRUCTURES AND ALGORITHMS
+END SEMESTER EXAMINATION, DECEMBER 2023
+Time: 3 hours                                  Maximum marks: 60
+Attempt all questions.
+
+Q1. (a) Define time complexity. Explain Big-O notation with examples.            [4 marks]
+    (b) Write an algorithm to insert a node at the end of a singly linked list.   [4 marks]
+
+Q2. Convert the infix expression (A + B) * (C - D) / E to postfix using a stack
+    and evaluate the postfix result for A=6, B=2, C=9, D=5, E=4.                  [6 marks]
+
+Q3. Explain the circular queue and write the enqueue and dequeue operations.      [5 marks]
+
+Q4. Construct a binary search tree by inserting 50, 30, 70, 20, 40, 60, 80.
+    Show the inorder, preorder and postorder traversals. Then delete 30.          [8 marks]
+
+Q5. What is an AVL tree? Insert 10, 20, 30, 40, 50, 25 into an empty AVL tree
+    showing every rotation.                                                       [8 marks]
+
+Q6. Explain Dijkstra's shortest path algorithm. Apply it to a weighted graph of
+    six vertices and show each step.                                              [8 marks]
+
+Q7. Differentiate between BFS and DFS. Write the algorithm for BFS.               [5 marks]
+
+Q8. Find the minimum spanning tree of a given graph using Kruskal's algorithm.    [6 marks]
+
+Q9. Sort the list 38, 27, 43, 3, 9, 82, 10 using merge sort and show the steps.
+    Write the time complexity.                                                    [6 marks]
+
+Q10. Explain hashing. Describe collision resolution using chaining with an example. [4 marks]
+
+Q11. Write a short note on the history of programming languages.                  [2 marks]

@@ -1,0 +1,33 @@
+CS201 - DATA STRUCTURES AND ALGORITHMS
+B.Tech Computer Science, Semester 3          Credits: 4
+
+UNIT I: INTRODUCTION AND LINEAR DATA STRUCTURES
+Introduction to data structures and abstract data types. Time and space complexity,
+asymptotic notation (Big-O, Omega, Theta). Arrays: representation, insertion, deletion,
+and searching. Linked lists singly, doubly and circular linked lists with operations.
+Applications of linked lists: polynomial addition.
+
+UNIT II: STACKS AND QUEUES
+Stack ADT and its array and linked implementations. Applications of stacks: infix to
+postfix conversion, postfix evaluation, balanced parentheses, recursion. Queue ADT,
+circular queue, double-ended queue (deque), priority queue. Applications of queues.
+
+UNIT III: TREES
+Tree terminology and binary trees. Tree traversals: inorder, preorder, postorder and
+level order. Binary search trees: insertion, deletion, searching. AVL trees and rotations.
+B-trees and B+ trees. Heaps: min heap, max heap, heap sort. Huffman coding.
+
+UNIT IV: GRAPHS
+Graph representations: adjacency matrix and adjacency list. Graph traversals: breadth
+first search and depth first search. Minimum spanning trees: Prim's and Kruskal's
+algorithms. Shortest paths: Dijkstra's algorithm, Bellman-Ford algorithm.
+Topological sorting. Union-find (disjoint sets).
+
+UNIT V: SORTING, SEARCHING AND HASHING
+Sorting: bubble sort, selection sort, insertion sort, merge sort, quick sort, and
+comparison of their complexities. Linear search and binary search. Hashing: hash
+functions, collision resolution by chaining and open addressing.
+
+Recommended books:
+1. Horowitz, Sahni - Fundamentals of Data Structures
+2. Cormen et al. - Introduction to Algorithms
